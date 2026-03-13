@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fera Febrianti Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(180deg,#0a0a12,#111126);
+color:white;
+overflow-x:hidden;
+}
+
+/* BACKGROUND GLOW */
+
+body::before{
+content:"";
+position:fixed;
+width:600px;
+height:600px;
+background:#5b7cff;
+filter:blur(200px);
+top:-200px;
+left:-200px;
+opacity:.4;
+z-index:-1;
+}
+
+body::after{
+content:"";
+position:fixed;
+width:500px;
+height:500px;
+background:#a855f7;
+filter:blur(200px);
+bottom:-200px;
+right:-200px;
+opacity:.4;
+z-index:-1;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:fixed;
+width:100%;
+backdrop-filter:blur(10px);
+background:rgba(0,0,0,0.3);
+z-index:1000;
+}
+
+.logo{
+font-weight:700;
+font-size:20px;
+}
+
+.verify{
+color:#1DA1F2;
+margin-left:6px;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:15px;
+opacity:.8;
+}
+
+nav a:hover{
+opacity:1;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:64px;
+font-weight:700;
+}
+
+.hero span{
+background:linear-gradient(90deg,#00e5ff,#a855f7);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+max-width:600px;
+margin:20px 0;
+opacity:.7;
+}
+
+.btn{
+padding:12px 28px;
+border-radius:30px;
+background:linear-gradient(90deg,#00e5ff,#a855f7);
+border:none;
+color:white;
+cursor:pointer;
+font-weight:600;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+/* SECTION */
+
+section{
+padding:120px 10%;
+}
+
+.title{
+text-align:center;
+font-size:36px;
+margin-bottom:60px;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+/* GLASS CARD */
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:20px;
+padding:30px;
+}
+
+/* EXPERTISE */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+}
+
+.skill{
+transition:.3s;
+}
+
+.skill:hover{
+transform:translateY(-6px);
+}
+
+/* PROJECT */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.project{
+overflow:hidden;
+border-radius:18px;
+background:rgba(255,255,255,0.05);
+transition:.3s;
+}
+
+.project img{
+width:100%;
+display:block;
+}
+
+.project:hover{
+transform:translateY(-8px);
+}
+
+.project-info{
+padding:20px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:inline-block;
+margin-top:20px;
+color:#00e5ff;
+text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+opacity:.6;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:40px;
+}
+
+.about{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Fera Febrianti <span class="verify">✔</span>
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#expertise">Expertise</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<h1>Hello I'm <span>Fera Febrianti</span></h1>
+
+<p>
+Digital Marketing Specialist, Designer, dan Front-End Enthusiast
+yang fokus membangun identitas brand dan pengalaman digital modern.
+</p>
+
+<a href="#projects" class="btn">View Projects</a>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about">
+
+<img src="https://via.placeholder.com/500">
+
+<div class="card">
+
+<p>
+
+Halo! Saya Fera Febrianti, S.M., seorang spesialis pemasaran digital yang hobi merancang identitas brand dan konten visual yang berkesan. Meski cenderung introvert, saya memiliki ketertarikan besar pada dunia luar, terutama melalui traveling dan wisata kuliner yang seringkali menjadi sumber inspirasi utama dalam karya-karya kreatif saya.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EXPERTISE -->
+
+<section id="expertise">
+
+<h2 class="title">Expertise</h2>
+
+<div class="skills">
+
+<div class="card skill">Digital Marketing</div>
+<div class="card skill">Social Media Specialist</div>
+<div class="card skill">Online Shop Marketing</div>
+<div class="card skill">Graphic Design</div>
+<div class="card skill">UI / UX Design</div>
+<div class="card skill">Front-End Development</div>
+<div class="card skill">Content Writing</div>
+<div class="card skill">Branding Strategy</div>
+
+</div>
+
+</section>
+
+<!-- PROJECT -->
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+
+<img src="https://via.placeholder.com/400">
+
+<div class="project-info">
+
+<h3>Social Media Campaign</h3>
+
+<p>Strategi digital marketing untuk meningkatkan engagement brand.</p>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://via.placeholder.com/400">
+
+<div class="project-info">
+
+<h3>Brand Identity Design</h3>
+
+<p>Pembuatan visual branding untuk berbagai bisnis.</p>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://via.placeholder.com/400">
+
+<div class="project-info">
+
+<h3>Website UI Design</h3>
+
+<p>Desain tampilan website modern dan responsif.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+
+<p>Untuk kolaborasi ataupun sekedar bertanya hubungi nomor saya ya</p>
+
+<p>Email : xavera31@gmail.com</p>
+
+<a href="https://wa.me/6285708143870">
+WhatsApp : 085708143870
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Fera Febrianti Portfolio
+
+</footer>
+
+<script>
+
+/* Navbar blur effect */
+
+window.addEventListener("scroll",()=>{
+
+const nav=document.querySelector("nav")
+
+if(window.scrollY>50){
+nav.style.background="rgba(0,0,0,0.6)"
+}else{
+nav.style.background="rgba(0,0,0,0.3)"
+}
+
+})
+
+</script>
+
+</body>
+</html>
